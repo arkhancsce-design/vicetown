@@ -1,0 +1,26 @@
+{
+  "overview": "Metropolis is a high-fidelity third-person open-world sandbox game set in a sprawling modern city. Drive vehicles, commit crimes, evade a 3-star police wanted system, wield a full arsenal of weapons, customize your character, and explore a living city with NPCs, day/night cycles, and weather effects.",
+  "features": [
+    "Third-person open-world city with 4 distinct districts (Industrial, Residential, Luxury, Slums)",
+    "Fully controllable player with WASD movement, sprint, stamina, and fall damage",
+    "Driveable vehicles with physics, damage modeling, and weather-affected traction",
+    "3-star wanted system with escalating police response: foot patrol, squad cars, tactical backup",
+    "Full weapon arsenal: melee, pistols, SMGs, rifles, grenades, and RPGs",
+    "Enterable building interiors with shops, safehouses, and functional wardrobes",
+    "Quest/mission system: accept jobs from NPCs, track objectives on minimap, earn rewards",
+    "Garage where you can buy, store, and summon vehicles",
+    "Dynamic day/night cycle and weather toggle affecting lighting and driving",
+    "Persistent save/load: position, wardrobe, quests, and garage inventory all saved"
+  ],
+  "category": "game",
+  "tags": [
+    "game",
+    "3d",
+    "open-world",
+    "sandbox",
+    "three-js",
+    "action",
+    "city"
+  ],
+  "last_updated": "2026-04-19T04:27:48.904Z"
+}
